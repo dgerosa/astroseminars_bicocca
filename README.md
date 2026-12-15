@@ -33,6 +33,7 @@ I tried running cron via Github actions as well, but it's not reliable.
 - 2027-02-18 13:30: [Seminar] Cailin Plunkett
 - 2027-02-16 14:00: PhD defense: Irene Ferranti, Matteo Boschini, Beatrice Moreschi
 - 2027-02-15 13:30: [Seminar] Isobel Romero-Shaw
+- 2027-01-28 13:30: [Seminar] Francesca Rizzo
 - 2027-01-21 13:30: [Seminar] Michele Bosi (SISSA)
 - 2027-01-14 13:30: [Seminar] Sara Gliorio
 - 2026-12-10 13:30: [Seminar] Hannah Dykaar
