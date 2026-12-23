@@ -29,6 +29,7 @@ I tried running cron via Github actions as well, but it's not reliable.
 ## Calendar event list
 
 <!-- EVENTS_START -->
+- 2027-03-25 13:30: [Seminar] Federico Abbate
 - 2027-03-11 13:30: [seminar] Anna McLeod
 - 2027-02-18 13:30: [Seminar] Cailin Plunkett
 - 2027-02-16 14:00: PhD defense: Irene Ferranti, Matteo Boschini, Beatrice Moreschi
